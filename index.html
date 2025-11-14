@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ética en la Privacidad y Protección de Datos Personales</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background-image:url('fondo.jpg');
+  background-size:cover;
+  background-attachment:fixed;
+}
+
+/* TÍTULO */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.8);
+  color:white;
+  padding:25px;
+  font-size:30px;
+  text-align:center;
+  z-index:1000;
+}
+
+/* BOTONES */
+nav{
+  position:fixed;
+  top:110px;
+  width:100%;
+  background:rgba(0,0,0,0.7);
+  padding:10px;
+  text-align:center;
+  z-index:999;
+}
+nav button{
+  margin:6px;
+  padding:12px 25px;
+  font-size:18px;
+  border:none;
+  border-radius:6px;
+  background:#036;
+  color:white;
+  cursor:pointer;
+}
+nav button:hover{
+  background:#024;
+}
+
+/* CONTENIDO CENTRAL */
+section{
+  margin-top:170px;
+  margin-left:10%;
+  margin-right:10%;
+  padding:20px;
+  background:rgba(0,0,0,0.6);
+  color:white;
+  border-radius:10px;
+  height:calc(100vh - 200px);
+  overflow-y:auto;
+}
+
+img, video, audio{
+  width:80%;
+  display:block;
+  margin:20px auto;
+  border-radius:10px;
+}
+
+footer{
+  text-align:center;
+  color:white;
+  font-size:14px;
+  opacity:0.6;
+  margin-top:10px;
+}
+</style>
+
+</head>
+<body>
+
+<header>Ética en la Privacidad y Protección de Datos Personales</header>
+
+<nav>
+  <button onclick="mostrar('intro')">Introducción</button>
+  <button onclick="mostrar('privacidad')">Privacidad</button>
+  <button onclick="mostrar('proteccion')">Protección de Datos</button>
+  <button onclick="mostrar('riesgos')">Riesgos Digitales</button>
+  <button onclick="mostrar('buenas')">Buenas Prácticas</button>
+</nav>
+
+<section id="contenido">
+<h2>Bienvenido</h2>
+<p>Selecciona un botón para aprender sobre ética en la privacidad y los datos personales.</p>
+</section>
+
+<script>
+function mostrar(sec){
+let html="";
+
+if(sec=="intro"){
+html = `
+<h2>Introducción</h2>
+<p>
+La ética en la privacidad y la protección de los datos personales es uno de los temas más importantes dentro de la informática moderna. 
+Todos los días compartimos información sin darnos cuenta: fotos, mensajes, ubicaciones, contactos, archivos y hasta nuestras preferencias 
+de consumo. Por esta razón, reflexionar sobre el uso responsable de los datos es fundamental para mantener una convivencia digital segura.
+</p>
+
+<p>
+Las tecnologías actuales permiten almacenar enormes cantidades de información, pero también aumentan el riesgo de que los datos sean 
+utilizados con fines maliciosos, vendidos sin permiso o rastreados por empresas o desconocidos. Por eso, la ética digital busca 
+establecer límites y normas para proteger la integridad, la libertad y los derechos de las personas en internet.
+</p>
+
+<p>
+A lo largo de esta página exploraremos conceptos esenciales como privacidad, protección de datos, riesgos digitales y buenas prácticas 
+de seguridad. Entender estos elementos permite a los futuros profesionales de la informática actuar con responsabilidad y respeto hacia 
+los usuarios y su información personal.
+</p>
+
+<video controls>
+  <source src="video1.mp4" type="video/mp4">
+</video>
+
+`;
+}
+
+if(sec=="privacidad"){
+html = `
+<h2>¿Qué es la Privacidad?</h2>
+
+<p>
+La privacidad es un derecho humano que permite a cada persona decidir qué información quiere compartir y con quién. En el 
+mundo digital, este derecho se vuelve más delicado, ya que muchos datos se recopilan automáticamente sin que el usuario lo note.
+</p>
+
+<p>
+En informática, la privacidad implica proteger información como: identidad, ubicación, historial de navegación, mensajes, documentos 
+personales y fotografías. Si esta información cae en manos equivocadas, puede utilizarse para extorsiones, seguimiento ilegal, 
+suplantación de identidad o discriminación.
+</p>
+
+<p>
+Por esta razón, respetar la privacidad no solo es un deber moral, sino también un compromiso profesional. Los informáticos deben 
+garantizar que los sistemas que crean respeten la voluntad de los usuarios, ofreciendo transparencia y seguridad.
+</p>
+
+<img src="img1.jpg">
+
+`;
+}
+
+if(sec=="proteccion"){
+html = `
+<h2>Protección de Datos Personales</h2>
+
+<p>
+Los datos personales son toda aquella información que permite identificar a una persona: nombre, dirección, CURP, rostro, voz, 
+huella digital, historial médico, información escolar o laboral. La protección de datos busca evitar que esta información sea robada, 
+modificada o usada sin permiso.
+</p>
+
+<p>
+En México, la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) establece reglas claras que 
+empresas y escuelas deben seguir para resguardar la información de los usuarios. De igual manera, a nivel internacional existen normas 
+como la GDPR en Europa, reconocida como una de las leyes más estrictas del mundo.
+</p>
+
+<p>
+El objetivo principal de estas reglas es evitar mal uso de la información y garantizar que cada dato esté seguro, encriptado y 
+protegido contra accesos no autorizados.
+</p>
+
+<img src="img2.jpg">
+
+`;
+}
+
+if(sec=="riesgos"){
+html = `
+<h2>Riesgos Digitales</h2>
+
+<p>
+Vivir en un entorno digital implica beneficios, pero también riesgos. Entre los peligros más comunes se encuentran el robo de 
+identidad, fraudes electrónicos, hackeos, filtración de bases de datos, clonación de cuentas y ataques de phishing.
+</p>
+
+<p>
+Algunas amenazas avanzadas incluyen spyware, malware, keyloggers y la venta ilegal de información personal en la “dark web”. 
+Estos ataques aprovechan errores humanos, contraseñas débiles o descuidos al navegar en páginas inseguras.
+</p>
+
+<p>
+Por ello, el usuario debe estar atento y aprender a detectar señales de peligro como correos falsos, mensajes sospechosos, 
+aplicaciones no confiables o cambios extraños en sus dispositivos.
+</p>
+
+<audio controls>
+  <source src="audio1.mp3" type="audio/mpeg">
+</audio>
+
+`;
+}
+
+if(sec=="buenas"){
+html = `
+<h2>Buenas Prácticas de Seguridad</h2>
+
+<p>
+La mejor forma de proteger la privacidad es adoptar hábitos digitales responsables. Entre las prácticas más recomendadas están: 
+usar contraseñas fuertes, activar la verificación en dos pasos, no compartir datos personales innecesarios, evitar redes WiFi 
+públicas, verificar la autenticidad de los sitios web y mantener los dispositivos actualizados.
+</p>
+
+<p>
+También es indispensable leer permisos de las aplicaciones, revisar configuraciones de privacidad en redes sociales y evitar 
+compartir información sensible en páginas sin certificado de seguridad (HTTPS).
+</p>
+
+<p>
+La ética digital comienza por pequeñas acciones cotidianas. Ser cuidadoso con los datos personales no solo protege la información, 
+sino también la identidad y la seguridad de cada usuario.
+</p>
+
+<img src="gif1.gif">
+
+`;
+}
+
+document.getElementById("contenido").innerHTML = html;
+}
+</script>
+
+<footer>
+UMB - Universidad Mexiquense del Bicentenario
+</footer>
+
+</body>
+</html>
